@@ -7,5 +7,9 @@ public class increment_decrement {
         int b = 20;
         System.out.println(++b);//output= 21 because b is incremented before the print statement
         System.out.println(b);//output= 21
+
+        int x=10;
+        int y=x++;
+        System.out.println(x+" "+y);//output= 11 10
     }
 }
