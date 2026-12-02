@@ -11,5 +11,9 @@ public class increment_decrement {
         int x=10;
         int y=x++;
         System.out.println(x+" "+y);//output= 11 10
+
+        int z=10;
+        int t=++z;
+        System.out.println(z+" "+t);//output= 11 11
     }
 }
